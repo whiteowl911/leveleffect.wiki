@@ -1,18 +1,4 @@
 
-
-
-
-                    <nav class="right pagination" aria-label="Pagination" id="pagination">
-        <ul class="inline-pagination">
-            <li><a class="m-r-1 btn-back" aria-label="Back" href="https://www.microsoftpressstore.com/articles/article.aspx?p=2233328&amp;seqNum=2">Back</a></li>
-        <li><a href="https://www.microsoftpressstore.com/articles/article.aspx?p=2233328&amp;seqNum=3#" onclick="event.preventDefault();" aria-label="Page 3 of 9" aria-current="page">Page 3 of 9</a></li>
-
-            <li><a class="m-l-1 btn-next" aria-label="Next" href="https://www.microsoftpressstore.com/articles/article.aspx?p=2233328&amp;seqNum=4">Next</a></li>
-        <ul>
-    </ul></ul></nav>
-
-            </div>
-            <div id="articleText">
                 
 
                 
