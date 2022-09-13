@@ -1,15 +1,9 @@
-# Windows registry information for advanced users
-
--   Article
--   04/06/2022
--   11 minutes to read
+# Windows registry 
 
 This article describes the Windows registry and provides information about how to edit and back up it.
 
-_Applies to:_   Windows 10 - all editions, Windows Server 2012 R2  
-_Original KB number:_   256986
 
-## [](https://docs.microsoft.com/en-us/troubleshoot/windows-server/performance/windows-registry-advanced-users#description-of-the-registry)Description of the registry
+
 
 The _Microsoft Computer Dictionary_, Fifth Edition, defines the registry as:
 
