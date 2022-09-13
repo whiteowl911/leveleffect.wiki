@@ -1,1 +1,1 @@
-Welcome to the leveleffect wiki!
+Welcome
