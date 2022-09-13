@@ -1,56 +1,5 @@
 
 
-                </div></div><div class="strap-logo"><a class="pearson-grapic-blue"><svg role="img" aria-labelledby="pearson-logotype" focusable="false" title="Pearson" viewBox="0 0 51.76765 15.628456" version="1.1" id="svg9820" inkscape:version="0.92.0 r15299" sodipodi:docname="pearson2.svg" height="26px" width="86px" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:svg="http://www.w3.org/2000/svg" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"><g inkscape:label="Layer 1" inkscape:groupmode="layer" id="layer1" transform="translate(-322.74252,-246.72015)"><g id="g9840" transform="matrix(0.26458333,0,0,0.26458333,322.81316,246.8401)"></g></g></svg></a></div></div></div></div><div id="headstrap" class="strap sixteen columns alpha omega clear clearfix"><div class="strap-logo"><a class="pearson-grapic-blue"><span class="pearson-logotype" id="pearson-logotype">Pearson</span> test
-            </a></div></div><div id="header" class=" sixteen columns alpha omega clearfix"><div class="cranium"><p class="logo-head" role="banner"><a href="https://www.microsoftpressstore.com/">
-                The Microsoft Press Store by Pearson
-              </a></p><div class="append-search-wide" data-set="headerSearch"><form name="headersearchform" id="headersearchform" class="form-header-search" method="GET" action="/search/index.aspx" role="search" novalidate="novalidate"><label for="query" class="is-vishidden">Search Microsoft Press Store</label><input type="text" name="query" id="query" autocomplete="off" placeholder="Search Microsoft Press Store"></form></div></div></div><div class="environment clearfix"><div class="wrapper"><div id="header" class=" sixteen columns alpha omega clearfix"><div class="cranium"><div class="append-nav-wide" data-set="headerNav"><div id="siteNav" class="nav-site" role="navigation"><div class="cranium"><ul class="nav list-inline" role="menubar"><li class="nav-item-parent" aria-expanded="false" role="menuitem" aria-haspopup="true" tabindex="0" aria-label="Topics"><span>Topics</span></li><li class="nav-item-parent" aria-expanded="false" role="menuitem" aria-haspopup="true" tabindex="0" aria-label="Formats"><span>Formats</span></li><li class="nav-item-parent" aria-expanded="false" role="menuitem" aria-haspopup="true" tabindex="0" aria-label="Series"><span>Series</span></li><li role="menuitem" tabindex="0"><a href="https://www.microsoftpressstore.com/authors/" tabindex="-1">Authors</a></li><li role="menuitem" tabindex="0"><a href="https://www.microsoftpressstore.com/promotions/index.aspx" tabindex="-1">Specials</a></li><li class="nav-item-parent" aria-expanded="false" role="menuitem" aria-haspopup="true" tabindex="0" aria-label="More"><span>More</span></li></ul></div></div></div></div></div>
-
-
-
-
-<main role="main" tabindex="-1" id="rContent" class="articleProduct content sixteen columns alpha omega clearfix">
-    
-
-<nav aria-label="Breadcrumb" class="crumb">
-    <ol>
-                <li><a href="https://www.microsoftpressstore.com/">Home</a></li>
-                <li><a href="https://www.microsoftpressstore.com/articles/index.aspx" aria-current="page">Sample chapters</a></li>
-    </ol>
-</nav>
-    <div class="eleven columns alpha">
-        <div id="articleContent" class="clearfix">
-                <h1>
-                    <a href="https://www.microsoftpressstore.com/articles/article.aspx?p=2233328">Processes, Threads, and Jobs in the Windows Operating System</a>
-                </h1>
-                        <ul class="list-plain left">
-                <li>6/17/2009</li>
-            </ul>
-            <div class="row separator-v clear clearfix">
-                <div class="p-t-2p left p-r-2">
-                        <a href="https://www.microsoftpressstore.com/articles/article.aspx?p=2233328&amp;seqNum=3#" class="TOC" role="button" aria-pressed="false" aria-controls="articleTOCList">Contents</a>
-                        <div id="articleTOC">                                
-                            
-                        </div>
-                    
-                </div>
-                <span class="icons-print-container p-t-2p m-r-2 left">
-                    <a class="icons-print-content" href="https://www.microsoftpressstore.com/articles/printerfriendly/2233328" title="Print"></a>
-                </span>
-
-<ul class="list-inline icons-social left">
-    <li class="list-icon icons-socialsprite-fb m-r-2 m-b-0">
-        <a title="Share on Facebook" class="addthis_button_facebook icons-social-fb at300b at300bs" target="_blank" href="https://www.addthis.com/bookmark.php?pub=docs&amp;v=250&amp;source=tbx-250&amp;tt=0&amp;s=facebook&amp;url=http%3A%2F%2Fwww.addthis.com%2Fhelp%2Fcustomizing-addthis&amp;title=AddThis%20-%20Help%20-%20Customization%20Overview&amp;content=&amp;lng=en&amp;uid=492445fc58f29bf5">
-            <span class="is-vishidden">Like us on Facebook</span>
-        </a>
-    </li>
-    <li class="list-icon icons-socialsprite-twitter m-r-2 m-b-0">
-        <a title="Tweet This" class="addthis_button_twitter icons-social-twitter at300b at300bs">
-            <span class="is-vishidden">Follow us on Twitter</span>
-        </a>
-    </li>
-    
-</ul>
-
 
 
                     <nav class="right pagination" aria-label="Pagination" id="pagination">
